@@ -1,0 +1,9 @@
+phreeqpython
+numpy
+pandas
+pyarrow
+matplotlib
+scikit-learn
+xgboost
+lightgbm
+jupyter
